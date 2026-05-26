@@ -1,5 +1,14 @@
-# 💫 About Me:
-🎓 3rd-year B.Tech CSE (AIML) student at SRM Institute of Science and Technology, Tiruchirappalli<br><br>🤖 Strong interest in Artificial Intelligence and Machine Learning<br><br>💻 Proficient in Python, Java, C++, and C<br><br>🧠 Good foundation in Data Structures, OOP, and Problem Solving<br><br>📚 Actively working on academic and real-world projects in AIML<br><br>🔍 Experienced with ML model building, data preprocessing, and evaluation<br><br>🧪 Familiar with NLP, Sentiment Analysis, and Text Classification<br><br>🛠️ Hands-on with tools like Git, GitHub, Jupyter Notebook, LaTeX<br><br>🚀 Currently building multiple projects and improving full-stack + ML skills<br><br>🎯 Goal-oriented learner aiming for a career in AI/ML Engineering<br><br>🤝 Open to collaboration, internships, and open-source contributions
+# About Me
+
+I am a 3rd-year B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning) student at SRM Institute of Science and Technology, Tiruchirappalli, with a strong interest in Artificial Intelligence, Machine Learning, and software development.
+
+I possess solid programming skills in Python, Java, C++, and C, along with a strong foundation in Data Structures, Object-Oriented Programming, and problem-solving.
+
+My academic and project experience includes developing AI/ML-based solutions involving Natural Language Processing, Sentiment Analysis, Text Classification, and predictive modeling. I am experienced in data preprocessing, model training, evaluation, and working with real-world datasets to build practical and scalable solutions.
+
+In addition to machine learning, I actively explore full-stack development and modern development workflows. I am proficient with tools and platforms such as Git, GitHub, Jupyter Notebook, and LaTeX, which support my development, research, and documentation process.
+
+I am a motivated and goal-oriented learner who continuously works on improving technical expertise through projects, research, and hands-on implementation. I am currently seeking opportunities for internships, collaborations, and open-source contributions to further enhance my skills and contribute to impactful technology solutions.
 
 
 ## 🌐 Socials:
